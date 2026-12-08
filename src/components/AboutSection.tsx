@@ -18,7 +18,7 @@ const HIGHLIGHTS = [
 
 export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenWhatsApp }) => {
   return (
-    <section id="conheca" className="relative bg-[#FFF9FB] text-[#2D1620] pt-14 sm:pt-20 pb-28 sm:pb-36 overflow-hidden">
+    <section id="conheca" className="relative bg-[#070606] text-[#F7F3EB] pt-14 sm:pt-20 pb-28 sm:pb-36 overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Narrative Column */}
@@ -29,26 +29,26 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenWhatsApp }) =>
             transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-6 space-y-6"
           >
-            <div className="inline-flex items-center gap-2 text-sm font-semibold tracking-wide text-[#DF1B63]">
-              <span>Conheça a Aninha Pet House</span>
-              <Heart className="w-4 h-4 fill-[#DF1B63]/20 text-[#DF1B63]" />
+            <div className="inline-flex items-center gap-2 text-sm font-semibold tracking-wide text-[#F3D28F]">
+              <span>Sobre a DOGVIP</span>
+              <Heart className="w-4 h-4 fill-[#D91262]/30 text-[#D91262]" />
             </div>
 
-            <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] tracking-tight text-[#2D1620]">
-              Cuidado, carinho e amor{' '}
-              <span className="text-[#DF1B63]">enquanto você fica tranquilo.</span>
+            <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] tracking-tight text-white">
+              Cuidado, beleza e amor{' '}
+              <span className="text-[#F43F85]">para o seu pet!</span>
             </h2>
 
-            <p className="text-base sm:text-lg text-[#6B4D59] leading-relaxed max-w-[60ch]">
-              Na Aninha Pet House, cada detalhe é pensado para proporcionar conforto, diversão,
-              segurança e carinho todos os dias. Um ambiente preparado para que seu melhor amigo
-              viva experiências especiais, receba atenção e aproveite cada momento.
+            <p className="text-base sm:text-lg text-[#CFC6B8] leading-relaxed max-w-[60ch]">
+              Na DOGVIP, oferecemos um atendimento especializado com profissionais qualificados e
+              muito carinho em cada detalhe, proporcionando conforto, bem-estar e segurança para o
+              seu melhor amigo todos os dias.
             </p>
 
             <ul className="space-y-3 pt-2">
               {HIGHLIGHTS.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-[#2D1620]/90 text-sm sm:text-base font-medium">
-                  <PawPrint className="w-4 h-4 text-[#DF1B63] shrink-0 mt-1" />
+                <li key={item} className="flex items-start gap-3 text-[#F7F3EB]/90 text-sm sm:text-base font-medium">
+                  <PawPrint className="w-4 h-4 text-[#F3D28F] shrink-0 mt-1" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -57,10 +57,10 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenWhatsApp }) =>
             <div className="pt-4">
               <button
                 type="button"
-                onClick={() => onOpenWhatsApp('Conhecer o Espaço')}
-                className="inline-flex items-center gap-3 px-7 py-4 bg-[#DF1B63] hover:bg-[#C21354] text-white font-semibold text-sm sm:text-base rounded-full shadow-md transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8C0D3D]"
+                onClick={() => onOpenWhatsApp('Conhecer a DOGVIP')}
+                className="inline-flex items-center gap-3 px-7 py-4 bg-[#D91262] hover:bg-[#B80D52] text-white font-semibold text-sm sm:text-base rounded-full shadow-lg transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3D28F]"
               >
-                <span>Agendar uma Visita</span>
+                <span>Conheça mais</span>
                 <ArrowRight className="w-4 h-4 text-white" />
               </button>
             </div>
@@ -74,22 +74,22 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenWhatsApp }) =>
             transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-6 relative"
           >
-            {/* Organic rose & blush background shapes */}
+            {/* Organic gold & magenta glow shapes */}
             <div
-              className="absolute -inset-4 sm:-inset-6 bg-[#F9A8C6]/30 rounded-[3rem_5rem_3.5rem_5rem] -rotate-3 pointer-events-none"
+              className="absolute -inset-4 sm:-inset-6 bg-[#D4A04D]/15 border border-[#D4A04D]/25 rounded-[3rem_5rem_3.5rem_5rem] -rotate-3 pointer-events-none"
               aria-hidden="true"
             />
             <div
-              className="absolute -bottom-6 -right-4 w-44 h-44 bg-[#DF1B63]/20 rounded-full blur-2xl pointer-events-none"
+              className="absolute -bottom-6 -right-4 w-44 h-44 bg-[#D91262]/20 rounded-full blur-2xl pointer-events-none"
               aria-hidden="true"
             />
 
-            <div className="relative max-w-xl mx-auto">
-              <div className="overflow-hidden rounded-[2.25rem_1.5rem_2.5rem_1.5rem] shadow-xl aspect-[4/3] bg-[#FDEBF1] ring-4 ring-white">
+            <div className="relative max-w-md mx-auto">
+              <div className="overflow-hidden rounded-[2.25rem_1.5rem_2.5rem_1.5rem] shadow-2xl aspect-[4/5] bg-[#16120F] ring-2 ring-[#D4A04D]/55">
                 <SmartMedia
-                  src={MEDIA_ASSETS.aboutCarinhoCasa}
-                  alt="Momento de carinho e acolhimento com cãozinho na Aninha Pet House"
-                  className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"
+                  src={MEDIA_ASSETS.dogvipBulldogPhoto}
+                  alt="Bulldog Francês feliz de bandana na DOGVIP"
+                  className="w-full h-full object-cover object-[center_20%] transition-transform duration-700 hover:scale-[1.03]"
                   containerClassName="w-full h-full"
                 />
               </div>
@@ -100,7 +100,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenWhatsApp }) =>
 
       {/* Organic Wave into Nossos Serviços */}
       <div className="absolute -bottom-[1px] left-0 right-0 pointer-events-none">
-        <WaveDivider fill="#DF1B63" />
+        <WaveDivider fill="#120F0D" accentLayer accentColor="#D4A04D" />
       </div>
     </section>
   );

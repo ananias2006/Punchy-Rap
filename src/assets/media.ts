@@ -1,10 +1,3 @@
-import contactHappyDogImg from './images/contact_happy_dog_1796394767481.jpg';
-import serviceAdestramentoImg from './images/service_adestramento_1796394766298.jpg';
-import serviceBanhoTosaImg from './images/service_banho_tosa_1796394766123.jpg';
-import serviceDaycareSocialImg from './images/service_daycare_social_1796394765166.jpg';
-import serviceHospedagemSuiteImg from './images/service_hospedagem_suite_1796394764620.jpg';
-import spaceCatLoungeImg from './images/space_cat_lounge_1796394766833.jpg';
-
 const publicAsset = (relativePath: string): string => {
   const base = import.meta.env.BASE_URL || '/';
   const normalizedBase = base.endsWith('/') ? base : `${base}/`;
@@ -12,23 +5,17 @@ const publicAsset = (relativePath: string): string => {
 };
 
 export const MEDIA_ASSETS = {
-  heroVideo: publicAsset('assets/aistudio/Sem_dar_zoom_expressao_fa69934a_21519383.mp4'),
-  aboutCarinhoCasa: publicAsset(
-    'assets/aistudio/Carinho_em_Casa_no_Ch_o_de_Cer_mica_e448f34b.png'
+  heroVideo: publicAsset('assets/aistudio/sem_dar_zoom_134aff6a_b05001d9.mp4'),
+  dogvipGroomingVideo: publicAsset(
+    'assets/aistudio/SaveClip.App_AQOQGFaGKkl76ohCvDe4qmrkqSYA5c-L7XYqvWLh_4dmL3rZQ8JqaYH3r8Bqg1lYrdpyUOGUZUDRQRZwZrxraqxiXj8IjoIJRR12B8Q_78d6020f.mp4'
   ),
-  poolVideo: publicAsset(
-    'assets/aistudio/SaveClip.App_AQPOAlre7uAwv9LSUN8cohOLsPqQrk1R7WfLl783GOGnoGcVqgU1MxBh1yMkZSw3wSF3cBweS5GTAzGaEoqaobRA3AYc8eAH07aURbg_48906469.mp4'
+  dogvipBulldogPhoto: publicAsset(
+    'assets/aistudio/SaveClip.App_774033793_18615897433034962_9150121671551082724_n_6e1af8ef.jpg'
   ),
-  realCaretakerGroup: publicAsset(
-    'assets/aistudio/SaveClip.App_652794811_18074397371449343_989744207657137971_n_dd835a91.jpg'
+  dogvipDaycareVideo: publicAsset(
+    'assets/aistudio/SaveClip.App_AQMRsjbit--8GR9SehBdsa0q3leHCMzMY6mqT5Sno8AHitWl1G84s2s-O9WDIJTKVPoO0mGQ07NTJtVjyYO2SObgFWgFPO5YCR2e6jw_a4a42cd0.mp4'
   ),
-  realBorderCollieKiss: publicAsset(
-    'assets/aistudio/SaveClip.App_655230796_18068981279278292_8557381919132687942_n_3091d3e3.jpg'
+  dogvipBathPhoto: publicAsset(
+    'assets/aistudio/SaveClip.App_669879390_18576711439054688_7574124653577169411_n_d06797c3.jpg'
   ),
-  contactHappyDog: contactHappyDogImg,
-  serviceAdestramento: serviceAdestramentoImg,
-  serviceBanhoTosa: serviceBanhoTosaImg,
-  serviceDaycareSocial: serviceDaycareSocialImg,
-  serviceHospedagemSuite: serviceHospedagemSuiteImg,
-  spaceCatLounge: spaceCatLoungeImg,
 };

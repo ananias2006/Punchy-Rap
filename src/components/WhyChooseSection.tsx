@@ -43,7 +43,7 @@ const DIFFERENTIALS = [
 
 export const WhyChooseSection: React.FC = () => {
   return (
-    <section className="relative bg-[#FDEBF1] text-[#2D1620] py-20 sm:py-28">
+    <section className="relative bg-[#120F0D] text-[#F7F3EB] py-20 sm:py-28 border-y border-[#D4A04D]/15">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -52,12 +52,12 @@ export const WhyChooseSection: React.FC = () => {
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-3xl mb-14 sm:mb-18 space-y-3"
         >
-          <span className="inline-block text-sm font-semibold tracking-wide text-[#DF1B63]">
-            Por que escolher a Aninha Pet House?
+          <span className="inline-block text-sm font-semibold tracking-wide text-[#F3D28F]">
+            Por que escolher a DOGVIP?
           </span>
-          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-[#2D1620]">
+          <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.12] text-white">
             Mais que cuidado.{' '}
-            <span className="text-[#DF1B63]">Uma segunda casa para seu pet.</span>
+            <span className="text-[#F43F85]">Uma experiência VIP para seu pet.</span>
           </h2>
         </motion.div>
 
@@ -71,15 +71,15 @@ export const WhyChooseSection: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.06, ease: [0.16, 1, 0.3, 1] }}
-                className="group flex flex-col items-start pt-6 border-t border-[#DF1B63]/15"
+                className="group flex flex-col items-start pt-6 border-t border-[#D4A04D]/25"
               >
-                <div className="w-12 h-12 rounded-2xl bg-[#DF1B63] text-white flex items-center justify-center mb-5 transition-transform duration-200 group-hover:-translate-y-1 group-hover:bg-[#C21354]">
+                <div className="w-12 h-12 rounded-2xl bg-[#1B1612] border border-[#D4A04D]/50 text-[#F3D28F] flex items-center justify-center mb-5 transition-all duration-200 group-hover:-translate-y-1 group-hover:bg-[#D91262] group-hover:border-[#D91262] group-hover:text-white">
                   <Icon className="w-6 h-6" strokeWidth={1.7} />
                 </div>
-                <h3 className="font-display font-bold text-xl text-[#2D1620] mb-2">
+                <h3 className="font-display font-bold text-xl text-white mb-2">
                   {item.title}
                 </h3>
-                <p className="text-sm sm:text-base text-[#6B4D59] leading-relaxed">
+                <p className="text-sm sm:text-base text-[#CFC6B8] leading-relaxed">
                   {item.description}
                 </p>
               </motion.div>

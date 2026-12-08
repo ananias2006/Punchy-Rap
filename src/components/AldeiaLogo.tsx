@@ -14,20 +14,20 @@ export const AldeiaLogoEmblem: React.FC<AldeiaLogoProps> = ({ size = 44, classNa
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={`shrink-0 ${className}`}
-      aria-label="Logo Aninha Pet House"
+      aria-label="Logo DOGVIP"
     >
       <circle
         cx="50"
         cy="50"
         r="46"
-        fill="#C21354"
-        stroke="#FFFFFF"
-        strokeWidth="2.5"
+        fill="#0B0908"
+        stroke="#D4A04D"
+        strokeWidth="2.8"
       />
-      {/* Stylized dog & cat line-art silhouette for Aninha Pet House */}
+      {/* Stylized dog & cat line-art silhouette for DOGVIP */}
       <path
         d="M27 78C26 64 30 50 38 42C36 35 38 25 45 22C50 20 55 24 56 30C61 29 66 32 67 37C67 41 63 45 58 47C55 48 53 51 54 56C56 62 56 70 53 78"
-        stroke="#FFFFFF"
+        stroke="#F3D28F"
         strokeWidth="2.4"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -35,15 +35,15 @@ export const AldeiaLogoEmblem: React.FC<AldeiaLogoProps> = ({ size = 44, classNa
       {/* Cat silhouette nestled beside the dog */}
       <path
         d="M57 78C58 67 60 58 63 52L61 42L68 48C71 47 74 47 77 48L84 42L82 52C85 58 86 67 84 78"
-        stroke="#FFFFFF"
+        stroke="#F3D28F"
         strokeWidth="2.2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       {/* Gentle heart / nose detail */}
-      <circle cx="48" cy="33" r="1.8" fill="#FFFFFF" />
-      <circle cx="70" cy="56" r="1.5" fill="#FFFFFF" />
-      <circle cx="76" cy="56" r="1.5" fill="#FFFFFF" />
+      <circle cx="48" cy="33" r="1.8" fill="#D91262" />
+      <circle cx="70" cy="56" r="1.5" fill="#F3D28F" />
+      <circle cx="76" cy="56" r="1.5" fill="#F3D28F" />
     </svg>
   );
 };

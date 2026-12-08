@@ -66,7 +66,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
 
   const buildWhatsAppMessage = () => {
     const lines = [
-      'Olá! Gostaria de falar com a *Aninha Pet House*.',
+      'Olá! Gostaria de falar com a *DOGVIP*.',
       '',
       `*Tutor(a):* ${tutorName.trim()}`,
       `*Nome do pet:* ${petName.trim()}`,
@@ -89,7 +89,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
   };
 
   const isFormValid = tutorName.trim().length > 0 && petName.trim().length > 0;
-  const whatsappUrl = `https://wa.me/554196936464?text=${encodeURIComponent(
+  const whatsappUrl = `https://wa.me/5543999369090?text=${encodeURIComponent(
     buildWhatsAppMessage()
   )}`;
 
@@ -130,7 +130,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 z-50 bg-[#4A0922]/80 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
+          className="fixed inset-0 z-50 bg-[#070606]/85 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
           onClick={onClose}
           role="dialog"
           aria-modal="true"
@@ -142,20 +142,20 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
             exit={{ opacity: 0, y: 12, scale: 0.97 }}
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-2xl bg-[#FFF9FB] text-[#2D1620] rounded-[2rem] shadow-2xl overflow-hidden my-auto border border-[#DF1B63]/15"
+            className="relative w-full max-w-2xl bg-[#120F0D] text-[#F7F3EB] rounded-[2rem] shadow-2xl overflow-hidden my-auto border border-[#D4A04D]/40"
           >
             {/* Modal Header */}
-            <div className="bg-[#DF1B63] text-white px-6 sm:px-8 py-5 flex items-center justify-between gap-4">
+            <div className="bg-[#0B0908] text-white px-6 sm:px-8 py-5 flex items-center justify-between gap-4 border-b border-[#D4A04D]/25">
               <div className="flex items-center gap-3.5">
                 <AldeiaLogoEmblem size={44} />
                 <div>
                   <h2
                     id="whatsapp-modal-title"
-                    className="font-display font-bold text-lg sm:text-xl leading-tight"
+                    className="font-display font-bold text-lg sm:text-xl leading-tight text-[#F3D28F]"
                   >
                     Atendimento via WhatsApp
                   </h2>
-                  <p className="text-xs sm:text-sm text-white/85">
+                  <p className="text-xs sm:text-sm text-[#CFC6B8]">
                     Conte um pouco sobre seu melhor amigo antes de iniciarmos a conversa
                   </p>
                 </div>
@@ -164,7 +164,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                 type="button"
                 onClick={onClose}
                 aria-label="Fechar formulário"
-                className="w-10 h-10 rounded-full bg-white/15 hover:bg-[#9E0F45] text-white flex items-center justify-center transition-colors cursor-pointer shrink-0"
+                className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#D91262] text-white flex items-center justify-center transition-colors cursor-pointer shrink-0"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -177,7 +177,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                 <div>
                   <label
                     htmlFor="tutor-name"
-                    className="block text-sm font-semibold text-[#2D1620] mb-1.5"
+                    className="block text-sm font-semibold text-[#F7F3EB] mb-1.5"
                   >
                     Seu nome *
                   </label>
@@ -190,19 +190,19 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                       if (errors.tutorName) setErrors((prev) => ({ ...prev, tutorName: undefined }));
                     }}
                     placeholder="Ex.: Mariana Silva"
-                    className={`w-full px-4 py-3 rounded-xl bg-white border text-sm text-[#2D1620] placeholder:text-[#6B4D59]/55 focus:outline-none focus:ring-2 focus:ring-[#DF1B63] ${
-                      errors.tutorName ? 'border-[#DF1B63]' : 'border-[#2D1620]/15'
+                    className={`w-full px-4 py-3 rounded-xl bg-[#1B1612] border text-sm text-[#F7F3EB] placeholder:text-[#CFC6B8]/45 focus:outline-none focus:ring-2 focus:ring-[#D91262] ${
+                      errors.tutorName ? 'border-[#D91262]' : 'border-[#D4A04D]/30'
                     }`}
                   />
                   {errors.tutorName && (
-                    <p className="mt-1 text-xs font-medium text-[#DF1B63]">{errors.tutorName}</p>
+                    <p className="mt-1 text-xs font-medium text-[#F43F85]">{errors.tutorName}</p>
                   )}
                 </div>
 
                 <div>
                   <label
                     htmlFor="pet-name"
-                    className="block text-sm font-semibold text-[#2D1620] mb-1.5"
+                    className="block text-sm font-semibold text-[#F7F3EB] mb-1.5"
                   >
                     Nome do pet *
                   </label>
@@ -215,12 +215,12 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                       if (errors.petName) setErrors((prev) => ({ ...prev, petName: undefined }));
                     }}
                     placeholder="Ex.: Thor, Mel..."
-                    className={`w-full px-4 py-3 rounded-xl bg-white border text-sm text-[#2D1620] placeholder:text-[#6B4D59]/55 focus:outline-none focus:ring-2 focus:ring-[#DF1B63] ${
-                      errors.petName ? 'border-[#DF1B63]' : 'border-[#2D1620]/15'
+                    className={`w-full px-4 py-3 rounded-xl bg-[#1B1612] border text-sm text-[#F7F3EB] placeholder:text-[#CFC6B8]/45 focus:outline-none focus:ring-2 focus:ring-[#D91262] ${
+                      errors.petName ? 'border-[#D91262]' : 'border-[#D4A04D]/30'
                     }`}
                   />
                   {errors.petName && (
-                    <p className="mt-1 text-xs font-medium text-[#DF1B63]">{errors.petName}</p>
+                    <p className="mt-1 text-xs font-medium text-[#F43F85]">{errors.petName}</p>
                   )}
                 </div>
               </div>
@@ -228,10 +228,10 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
               {/* Row 2: Species & Service */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <span className="block text-sm font-semibold text-[#2D1620] mb-1.5">
+                  <span className="block text-sm font-semibold text-[#F7F3EB] mb-1.5">
                     Espécie
                   </span>
-                  <div className="grid grid-cols-3 gap-1.5 p-1 bg-[#FDEBF1] rounded-xl">
+                  <div className="grid grid-cols-3 gap-1.5 p-1 bg-[#1B1612] border border-[#D4A04D]/25 rounded-xl">
                     {(['Cachorro', 'Gato', 'Cachorro e Gato'] as const).map((item) => (
                       <button
                         key={item}
@@ -243,8 +243,8 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                         }}
                         className={`py-2 px-2 text-xs font-semibold rounded-lg transition-colors cursor-pointer ${
                           species === item
-                            ? 'bg-[#DF1B63] text-white shadow-sm'
-                            : 'text-[#2D1620]/75 hover:text-[#2D1620]'
+                            ? 'bg-[#D91262] text-white shadow-sm'
+                            : 'text-[#CFC6B8] hover:text-white'
                         }`}
                       >
                         {item === 'Cachorro e Gato' ? 'Ambos' : item}
@@ -256,7 +256,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                 <div>
                   <label
                     htmlFor="service-select"
-                    className="block text-sm font-semibold text-[#2D1620] mb-1.5"
+                    className="block text-sm font-semibold text-[#F7F3EB] mb-1.5"
                   >
                     Serviço de interesse
                   </label>
@@ -268,7 +268,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                         : 'Hospedagem Pet'
                     }
                     onChange={(e) => setService(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl bg-white border border-[#2D1620]/15 text-sm text-[#2D1620] focus:outline-none focus:ring-2 focus:ring-[#DF1B63]"
+                    className="w-full px-4 py-3 rounded-xl bg-[#1B1612] border border-[#D4A04D]/30 text-sm text-[#F7F3EB] focus:outline-none focus:ring-2 focus:ring-[#D91262]"
                   >
                     {service.startsWith('Conhecer:') && (
                       <option value={service}>{service}</option>
@@ -284,7 +284,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
 
               {/* Row 3: Pet Size */}
               <div>
-                <span className="block text-sm font-semibold text-[#2D1620] mb-1.5">
+                <span className="block text-sm font-semibold text-[#F7F3EB] mb-1.5">
                   Porte do pet
                 </span>
                 <div className="flex flex-wrap gap-2">
@@ -295,8 +295,8 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                       onClick={() => setPetSize(size)}
                       className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-colors cursor-pointer ${
                         petSize === size
-                          ? 'bg-[#DF1B63] text-white border-[#DF1B63]'
-                          : 'bg-white text-[#2D1620]/80 border-[#2D1620]/15 hover:border-[#DF1B63]'
+                          ? 'bg-[#D91262] text-white border-[#D91262]'
+                          : 'bg-[#1B1612] text-[#CFC6B8] border-[#D4A04D]/30 hover:border-[#F3D28F]'
                       }`}
                     >
                       {size}
@@ -308,7 +308,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
               {/* Row 4: Vaccines & Medications */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
                 <div>
-                  <span className="block text-sm font-semibold text-[#2D1620] mb-1.5">
+                  <span className="block text-sm font-semibold text-[#F7F3EB] mb-1.5">
                     Vacinas em dia?
                   </span>
                   <div className="grid grid-cols-2 gap-2">
@@ -319,8 +319,8 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                         onClick={() => setVaccinesStatus(status)}
                         className={`py-2.5 px-3 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${
                           vaccinesStatus === status
-                            ? 'bg-[#FDEBF1] border-[#DF1B63] text-[#9E0F45]'
-                            : 'bg-white border-[#2D1620]/15 text-[#6B4D59]'
+                            ? 'bg-[#D4A04D]/20 border-[#F3D28F] text-[#F3D28F]'
+                            : 'bg-[#1B1612] border-[#D4A04D]/25 text-[#CFC6B8]'
                         }`}
                       >
                         {status === 'Sim, vacinas em dia' ? 'Sim, em dia' : 'Em atualização'}
@@ -330,7 +330,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                 </div>
 
                 <div>
-                  <span className="block text-sm font-semibold text-[#2D1620] mb-1.5">
+                  <span className="block text-sm font-semibold text-[#F7F3EB] mb-1.5">
                     Precisa tomar algum remédio?
                   </span>
                   <div className="grid grid-cols-2 gap-2">
@@ -341,8 +341,8 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                         onClick={() => setNeedsMedication(opt)}
                         className={`py-2.5 px-3 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${
                           needsMedication === opt
-                            ? 'bg-[#FDEBF1] border-[#DF1B63] text-[#9E0F45]'
-                            : 'bg-white border-[#2D1620]/15 text-[#6B4D59]'
+                            ? 'bg-[#D4A04D]/20 border-[#F3D28F] text-[#F3D28F]'
+                            : 'bg-[#1B1612] border-[#D4A04D]/25 text-[#CFC6B8]'
                         }`}
                       >
                         {opt === 'Sim' ? 'Sim, usa medicação' : 'Não precisa'}
@@ -357,7 +357,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                 <div>
                   <label
                     htmlFor="medication-details"
-                    className="block text-sm font-semibold text-[#2D1620] mb-1.5"
+                    className="block text-sm font-semibold text-[#F7F3EB] mb-1.5"
                   >
                     Qual remédio e horários?
                   </label>
@@ -367,7 +367,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                     value={medicationDetails}
                     onChange={(e) => setMedicationDetails(e.target.value)}
                     placeholder="Ex.: Nome da medicação, dose e horário"
-                    className="w-full px-4 py-3 rounded-xl bg-white border border-[#DF1B63]/45 text-sm text-[#2D1620] placeholder:text-[#6B4D59]/55 focus:outline-none focus:ring-2 focus:ring-[#DF1B63]"
+                    className="w-full px-4 py-3 rounded-xl bg-[#1B1612] border border-[#D4A04D]/45 text-sm text-[#F7F3EB] placeholder:text-[#CFC6B8]/45 focus:outline-none focus:ring-2 focus:ring-[#D91262]"
                   />
                 </div>
               )}
@@ -376,7 +376,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
               <div>
                 <label
                   htmlFor="pet-observations"
-                  className="block text-sm font-semibold text-[#2D1620] mb-1.5"
+                  className="block text-sm font-semibold text-[#F7F3EB] mb-1.5"
                 >
                   Alguma observação especial?
                 </label>
@@ -386,25 +386,25 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
                   value={observations}
                   onChange={(e) => setObservations(e.target.value)}
                   placeholder="Ex.: Rotina alimentar, alergias, temperamento com outros pets, datas desejadas..."
-                  className="w-full px-4 py-3 rounded-xl bg-white border border-[#2D1620]/15 text-sm text-[#2D1620] placeholder:text-[#6B4D59]/55 focus:outline-none focus:ring-2 focus:ring-[#DF1B63] resize-none"
+                  className="w-full px-4 py-3 rounded-xl bg-[#1B1612] border border-[#D4A04D]/30 text-sm text-[#F7F3EB] placeholder:text-[#CFC6B8]/45 focus:outline-none focus:ring-2 focus:ring-[#D91262] resize-none"
                 />
               </div>
 
               {/* Confirmation notice if user already clicked */}
               {sentConfirmation && isFormValid && (
-                <div className="p-4 rounded-2xl bg-[#FDEBF1] border border-[#DF1B63]/35 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-[#8C0D3D]">
-                    <PawPrint className="w-4 h-4 text-[#DF1B63] shrink-0 mt-0.5" />
+                <div className="p-4 rounded-2xl bg-[#1B1612] border border-[#D4A04D]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-[#F3D28F]">
+                    <PawPrint className="w-4 h-4 text-[#F3D28F] shrink-0 mt-0.5" />
                     <span>
-                      Mensagem pronta para envio ao WhatsApp <strong>(41) 9693-6464</strong>.
+                      Mensagem pronta para envio ao WhatsApp <strong>(43) 99936-9090</strong>.
                     </span>
                   </div>
                   <button
                     type="button"
                     onClick={handleCopySummary}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white text-xs font-semibold text-[#8C0D3D] border border-[#DF1B63]/20 hover:bg-[#FFF0F5] transition-colors cursor-pointer shrink-0"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0B0908] text-xs font-semibold text-[#F3D28F] border border-[#D4A04D]/35 hover:bg-[#16120F] transition-colors cursor-pointer shrink-0"
                   >
-                    {copied ? <Check className="w-3.5 h-3.5 text-emerald-700" /> : <Copy className="w-3.5 h-3.5" />}
+                    {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
                     <span>{copied ? 'Copiado!' : 'Copiar texto'}</span>
                   </button>
                 </div>
@@ -412,15 +412,15 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({
 
               {/* Submit / Direct WhatsApp Link */}
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
-                <p className="text-xs text-[#6B4D59]">
-                  Atendimento direto no WhatsApp: <strong className="tabular-nums">(41) 9693-6464</strong>
+                <p className="text-xs text-[#CFC6B8]">
+                  Atendimento direto no WhatsApp: <strong className="tabular-nums text-[#F3D28F]">(43) 99936-9090</strong>
                 </p>
                 <a
                   href={isFormValid ? whatsappUrl : '#whatsapp-enviar'}
                   target={isFormValid ? '_blank' : undefined}
                   rel={isFormValid ? 'noopener noreferrer' : undefined}
                   onClick={handleValidateAttempt}
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-[#DF1B63] hover:bg-[#C21354] text-white font-bold text-sm sm:text-base rounded-full shadow-lg transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-[#D91262] hover:bg-[#B80D52] text-white font-bold text-sm sm:text-base rounded-full shadow-lg transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] whitespace-nowrap"
                 >
                   <MessageCircle className="w-5 h-5" />
                   <span>Enviar no WhatsApp</span>

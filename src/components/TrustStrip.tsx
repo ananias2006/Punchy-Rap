@@ -33,7 +33,7 @@ const TRUST_ITEMS = [
 
 export const TrustStrip: React.FC = () => {
   return (
-    <section className="relative bg-[#DF1B63] text-white pt-8 sm:pt-12 pb-16 sm:pb-20">
+    <section className="relative bg-[#120F0D] text-[#F7F3EB] pt-8 sm:pt-12 pb-16 sm:pb-20">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-6">
           {TRUST_ITEMS.map((item, idx) => {
@@ -47,13 +47,13 @@ export const TrustStrip: React.FC = () => {
                 transition={{ duration: 0.45, delay: idx * 0.06, ease: [0.16, 1, 0.3, 1] }}
                 className="flex flex-col items-center text-center group"
               >
-                <div className="w-16 h-16 rounded-full border border-white/45 bg-white/15 flex items-center justify-center mb-4 transition-transform duration-200 group-hover:scale-105 group-hover:border-white">
-                  <Icon className="w-7 h-7 text-white" strokeWidth={1.6} />
+                <div className="w-16 h-16 rounded-full border border-[#D4A04D]/60 bg-[#1B1612] flex items-center justify-center mb-4 transition-transform duration-200 group-hover:scale-105 group-hover:border-[#F3D28F]">
+                  <Icon className="w-7 h-7 text-[#F3D28F]" strokeWidth={1.6} />
                 </div>
                 <h2 className="font-display font-semibold text-base sm:text-lg text-white mb-1.5">
                   {item.title}
                 </h2>
-                <p className="text-sm text-white/90 leading-relaxed max-w-[26ch]">
+                <p className="text-sm text-[#CFC6B8] leading-relaxed max-w-[26ch]">
                   {item.description}
                 </p>
               </motion.div>
@@ -62,9 +62,9 @@ export const TrustStrip: React.FC = () => {
         </div>
       </div>
 
-      {/* Organic transition into Crisp Blush White */}
+      {/* Organic transition into Deep Obsidian */}
       <div className="absolute -bottom-[1px] left-0 right-0 pointer-events-none">
-        <WaveDivider fill="#FFF9FB" />
+        <WaveDivider fill="#070606" accentLayer accentColor="#D4A04D" />
       </div>
     </section>
   );

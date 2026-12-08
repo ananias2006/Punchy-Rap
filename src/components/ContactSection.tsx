@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { MessageCircle, Phone } from 'lucide-react';
+import { MessageCircle, Phone, MapPin } from 'lucide-react';
 import { SmartMedia } from './SmartMedia';
 import { WaveDivider } from './WaveDivider';
 import { MEDIA_ASSETS } from '../assets/media';
@@ -13,11 +13,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenWhatsApp }
   return (
     <section
       id="contato"
-      className="relative bg-[#C21354] text-white pt-12 sm:pt-16 pb-28 sm:pb-36 overflow-hidden"
+      className="relative bg-[#16110E] text-white pt-12 sm:pt-16 pb-28 sm:pb-36 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          {/* Happy Dog & Cat Visual Framed in Organic Pink Backdrop */}
+          {/* Happy Dog & Cat Visual Framed in Organic Gold Backdrop */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -27,18 +27,18 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenWhatsApp }
           >
             <div className="relative w-full max-w-md">
               <div
-                className="absolute -inset-3 bg-[#F9A8C6] rounded-[3.25rem_2.25rem_3.75rem_2.5rem] rotate-2 pointer-events-none"
+                className="absolute -inset-3 bg-[#D4A04D]/30 border border-[#D4A04D]/50 rounded-[3.25rem_2.25rem_3.75rem_2.5rem] rotate-2 pointer-events-none"
                 aria-hidden="true"
               />
               <div
-                className="absolute -inset-1 bg-[#8C0D3D] rounded-[3rem_2rem_3.5rem_2.25rem] -rotate-2 pointer-events-none"
+                className="absolute -inset-1 bg-[#0B0908] rounded-[3rem_2rem_3.5rem_2.25rem] -rotate-2 pointer-events-none"
                 aria-hidden="true"
               />
-              <div className="relative overflow-hidden rounded-[2.75rem_1.75rem_3.25rem_2rem] aspect-[4/3] shadow-2xl bg-[#8C0D3D]">
+              <div className="relative overflow-hidden rounded-[2.75rem_1.75rem_3.25rem_2rem] aspect-square shadow-2xl bg-[#0B0908] ring-1 ring-[#D4A04D]/45">
                 <SmartMedia
-                  src={MEDIA_ASSETS.contactHappyDog}
-                  alt="Cachorro Golden Retriever feliz e gato descansando juntos na Aninha Pet House"
-                  className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                  src={MEDIA_ASSETS.dogvipBathPhoto}
+                  alt="Golden Retriever feliz tomando banho na DOGVIP"
+                  className="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
                   containerClassName="w-full h-full"
                 />
               </div>
@@ -54,29 +54,34 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenWhatsApp }
             className="lg:col-span-7 space-y-6 text-center lg:text-left"
           >
             <h2 className="font-display font-bold text-3xl sm:text-4xl lg:text-[3rem] leading-[1.08] text-white">
-              Seu melhor amigo merece essa experiência.
+              Traga seu pet para a <span className="text-[#F43F85]">DOGVIP!</span>
             </h2>
 
-            <p className="text-base sm:text-xl text-white/95 leading-relaxed max-w-[48ch] mx-auto lg:mx-0">
-              Entre em contato com a Aninha Pet House e conheça nosso espaço.
+            <p className="text-base sm:text-xl text-[#CFC6B8] leading-relaxed max-w-[48ch] mx-auto lg:mx-0">
+              Aqui, ele recebe o melhor cuidado, sempre. Entre em contato e agende um horário.
             </p>
+
+            <div className="flex items-center justify-center lg:justify-start gap-2.5 text-sm sm:text-base text-[#F3D28F]">
+              <MapPin className="w-5 h-5 text-[#F3D28F] shrink-0" />
+              <span>Rua Chile, 331 - Jardim Vila Rica, Cambé - PR</span>
+            </div>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 sm:gap-6 pt-2">
               <button
                 type="button"
                 onClick={() => onOpenWhatsApp()}
-                className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-white hover:bg-[#FFF0F5] text-[#C21354] font-bold text-sm sm:text-base tracking-wide rounded-full shadow-xl transition-all duration-200 hover:scale-[1.03] active:scale-[0.98] cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#D91262] hover:bg-[#B80D52] text-white font-bold text-sm sm:text-base tracking-wide rounded-full shadow-xl transition-all duration-200 hover:scale-[1.03] active:scale-[0.98] cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3D28F]"
               >
-                <MessageCircle className="w-5 h-5 text-[#DF1B63]" />
-                <span>FALAR PELO WHATSAPP</span>
+                <MessageCircle className="w-5 h-5 text-white" />
+                <span>AGENDE PELO WHATSAPP</span>
               </button>
 
               <a
-                href="tel:+554196936464"
-                className="inline-flex items-center gap-2.5 text-base sm:text-lg font-semibold text-white hover:text-[#FFD1E2] transition-colors py-2 whitespace-nowrap"
+                href="tel:+5543999369090"
+                className="inline-flex items-center gap-2.5 text-base sm:text-lg font-semibold text-[#F3D28F] hover:text-white transition-colors py-2 whitespace-nowrap"
               >
-                <Phone className="w-5 h-5 text-white" />
-                <span className="tabular-nums">(41) 9693-6464</span>
+                <Phone className="w-5 h-5 text-[#F3D28F]" />
+                <span className="tabular-nums">(43) 99936-9090</span>
               </a>
             </div>
           </motion.div>
@@ -85,7 +90,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenWhatsApp }
 
       {/* Organic Wave into Footer */}
       <div className="absolute -bottom-[1px] left-0 right-0 pointer-events-none">
-        <WaveDivider fill="#8C0D3D" accentLayer accentColor="#F9A8C6" />
+        <WaveDivider fill="#060505" accentLayer accentColor="#D4A04D" />
       </div>
     </section>
   );
