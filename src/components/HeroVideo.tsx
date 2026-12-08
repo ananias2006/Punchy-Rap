@@ -7,7 +7,7 @@ export const HeroVideo: React.FC = () => {
     <section
       id="inicio"
       aria-label="Apresentação em vídeo da DOGVIP"
-      className="relative w-full aspect-video md:aspect-auto md:h-[100svh] md:min-h-[540px] md:max-h-[960px] bg-[#070606] overflow-hidden flex items-center justify-center"
+      className="relative w-full bg-[#070606] overflow-hidden"
     >
       <video
         src={MEDIA_ASSETS.heroVideo}
@@ -16,11 +16,11 @@ export const HeroVideo: React.FC = () => {
         muted
         playsInline
         preload="auto"
-        className="w-full h-full object-contain block"
+        className="w-full aspect-video h-auto block"
       />
 
-      {/* Seamless organic bottom transition into the luxury obsidian trust band */}
-      <div className="absolute -bottom-[1px] left-0 right-0 z-10 pointer-events-none">
+      {/* Seamless organic bottom transition placed below the video so no frame area is clipped */}
+      <div className="w-full -mt-[1px] bg-[#070606] pointer-events-none">
         <WaveDivider fill="#120F0D" accentLayer accentColor="#D4A04D" />
       </div>
     </section>
